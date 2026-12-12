@@ -1,0 +1,55 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+dart_defines.json
+
+# Android
+android/app/build/
+android/app/release/
+android/.gradle/
+android/local.properties
+android/gradle.properties
+android/gradlew
+android/gradlew.bat
+
+# iOS
+ios/Runner/Generated.xcconfig
+ios/Flutter/Generated.xcconfig
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+*.xcworkspace
+!ios/Runner.xcworkspace
+xcuserdata/
+
+# Supabase
+supabase/.temp/
+supabase/functions/node_modules/
+
+# Logs
+*.log
+
+# Test coverage
+coverage/
+*.lcov
+
+# Build artifacts
+*.apk
+*.aab
+*.ipa
+*.dSYM

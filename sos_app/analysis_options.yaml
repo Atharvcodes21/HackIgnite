@@ -1,0 +1,52 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Style
+    prefer_single_quotes: true
+    prefer_double_quotes: false
+    prefer_interpolation_to_compose_strings: true
+    unnecessary_parenthesis: true
+    unnecessary_brace_in_string_interps: true
+    prefer_collection_literals: true
+    prefer_spread_collections: true
+    prefer_null_aware_operators: true
+    prefer_if_null_operators: true
+    prefer_conditional_assignment: true
+    use_key_in_widget_constructors: true
+    use_super_parameters: true
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    prefer_final_fields: true
+    prefer_final_locals: true
+    avoid_unnecessary_containers: true
+    sized_box_for_whitespace: true
+    use_decorated_box: true
+    avoid_returning_null_for_void: true
+    avoid_print: true
+    avoid_web_libraries_in_flutter: true
+
+    # Documentation
+    public_member_api_docs: false
+    document_ignores: false
+
+    # Performance
+    prefer_final_in_for_each: true
+    avoid_init_to_null: true
+    avoid_null_checks_in_equality_operators: true
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/generated/**"
+    - build/**
+    - android/**
+    - ios/**
+  errors:
+    invalid_annotation_target: ignore
+    missing_return: error
+    dead_code: error
+    unused_import: warning
+    unused_local_variable: warning
+    dead_null_aware_expression: warning
